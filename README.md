@@ -159,3 +159,8 @@ Mirror provides local control routes, conversion routes, decoder-challenge route
 - [COMPATIBILITY.md](COMPATIBILITY.md): OpenAI API compatibility details.
 - [TODO.md](TODO.md): issue-level project backlog.
 - [NEXT-STEPS.md](NEXT-STEPS.md): repository audit roadmap.
+
+## Support development
+
+[GitHub Sponsors](https://github.com/sponsors/defcron) supports Mirror maintenance,
+compatibility testing, and documentation.
